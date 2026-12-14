@@ -21,6 +21,13 @@
     "firstObservedOn": "2026-11-20"
   },
   {
+    "aci": "ACI0104547",
+    "buildNumber": 102100,
+    "branch": "20",
+    "sourceUrl": "https://developer.4d.com/FixedBugsList/nightly/20/",
+    "firstObservedOn": "2026-12-14"
+  },
+  {
     "aci": "ACI0106387",
     "buildNumber": 102103,
     "branch": "20",
@@ -539,6 +546,13 @@
     "firstObservedOn": "2026-11-20"
   },
   {
+    "aci": "ACI0104547",
+    "buildNumber": 100147,
+    "branch": "21_R5",
+    "sourceUrl": "https://developer.4d.com/FixedBugsList/nightly/21_R5/",
+    "firstObservedOn": "2026-12-14"
+  },
+  {
     "aci": "ACI0106514",
     "buildNumber": 100147,
     "branch": "21_R5",
@@ -607,6 +621,13 @@
     "branch": "21_R5",
     "sourceUrl": "https://developer.4d.com/FixedBugsList/nightly/21_R5/",
     "firstObservedOn": "2026-11-20"
+  },
+  {
+    "aci": "ACI0106536",
+    "buildNumber": 100159,
+    "branch": "21_R5",
+    "sourceUrl": "https://developer.4d.com/FixedBugsList/nightly/21_R5/",
+    "firstObservedOn": "2026-12-14"
   },
   {
     "aci": "ACI0106612",
@@ -803,5 +824,61 @@
     "branch": "21_R5",
     "sourceUrl": "https://developer.4d.com/FixedBugsList/nightly/21_R5/",
     "firstObservedOn": "2026-12-07"
+  },
+  {
+    "aci": "ACI0106718",
+    "buildNumber": 100234,
+    "branch": "21_R5",
+    "sourceUrl": "https://developer.4d.com/FixedBugsList/nightly/21_R5/",
+    "firstObservedOn": "2026-12-14"
+  },
+  {
+    "aci": "ACI0106665",
+    "buildNumber": 100235,
+    "branch": "21_R5",
+    "sourceUrl": "https://developer.4d.com/FixedBugsList/nightly/21_R5/",
+    "firstObservedOn": "2026-12-14"
+  },
+  {
+    "aci": "ACI0106707",
+    "buildNumber": 100235,
+    "branch": "21_R5",
+    "sourceUrl": "https://developer.4d.com/FixedBugsList/nightly/21_R5/",
+    "firstObservedOn": "2026-12-14"
+  },
+  {
+    "aci": "ACI0105939",
+    "buildNumber": 100249,
+    "branch": "21_R5",
+    "sourceUrl": "https://developer.4d.com/FixedBugsList/nightly/21_R5/",
+    "firstObservedOn": "2026-12-14"
+  },
+  {
+    "aci": "ACI0106712",
+    "buildNumber": 100249,
+    "branch": "21_R5",
+    "sourceUrl": "https://developer.4d.com/FixedBugsList/nightly/21_R5/",
+    "firstObservedOn": "2026-12-14"
+  },
+  {
+    "aci": "ACI0106724",
+    "buildNumber": 100249,
+    "branch": "21_R5",
+    "sourceUrl": "https://developer.4d.com/FixedBugsList/nightly/21_R5/",
+    "firstObservedOn": "2026-12-14"
+  },
+  {
+    "aci": "ACI0106586",
+    "buildNumber": 100250,
+    "branch": "21_R5",
+    "sourceUrl": "https://developer.4d.com/FixedBugsList/nightly/21_R5/",
+    "firstObservedOn": "2026-12-14"
+  },
+  {
+    "aci": "ACI0106727",
+    "buildNumber": 100250,
+    "branch": "21_R5",
+    "sourceUrl": "https://developer.4d.com/FixedBugsList/nightly/21_R5/",
+    "firstObservedOn": "2026-12-14"
   }
 ]
